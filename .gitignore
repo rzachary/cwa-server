@@ -1,27 +1,5 @@
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-.idea_modules/
-.runconfigs/
-.run/
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/nbdist/
-
-### VS Code ###
-.vscode/
-
-# Compiled class file
+# Java
 *.class
-
-# Log file
-*.log
-
-# Package Files #
 *.jar
 *.war
 *.nar
@@ -29,22 +7,111 @@
 *.zip
 *.tar.gz
 *.rar
+*.log
 
-# Project specifics
+# Maven
 target/
+pom.xml.versionsBackup
+**/.flattened-pom.xml
+release.properties
+dependency-reduced-pom.xml
 
-.DS_Store
+# Spring Boot
+application-*.properties
+application-*.yml
+application-*.yaml
+!application.properties
+!application.yml
+!application.yaml
 
-out/
+# IDE Files
+## IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+.idea_modules/
+.runconfigs/
+.run/
 
-.settings
+## Eclipse
 .project
 .classpath
 .factorypath
-.checkstyle
+.settings/
+.metadata/
 
-pom.xml.versionsBackup
-**/.flattened-pom.xml
+## NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/build/
+
+## VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.#*
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Test output
+/test-output/
+/test-results/
+
+# Build output
+out/
+build/
+
+# Coverage reports
+.jacoco/
+jacoco.exec
+
+# Spring Boot DevTools
+.restart
+
+# Environment-specific files
+.env
+.env.local
+.env.production
+.env.test
+
+# Security
+*.key
+*.pem
+*.p12
+*.jks
+!docker-compose-test-secrets/*.key
+!docker-compose-test-secrets/*.pem
+!docker-compose-test-secrets/*.p12
+!docker-compose-test-secrets/*.jks
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Project specific
+/temp/
 services/submission/src/test/resources/payload/mobile-client-payload.pb
 
-/temp/
+# Generated files
+generated/
+generated-sources/
+generated-test-sources/
