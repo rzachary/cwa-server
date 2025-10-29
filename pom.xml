@@ -80,7 +80,7 @@
     <findify-s3mock.version>0.2.6</findify-s3mock.version>
     <checkstyle.version>10.11.0</checkstyle.version>
     <semver4j.version>3.1.0</semver4j.version>
-    <upokecenter-cbor.version>4.5.2</upokecenter-cbor.version>
+    <upokecenter-cbor.version>4.5.6</upokecenter-cbor.version>
     <snakeyaml.version>1.33</snakeyaml.version>
     <json.version>20230227</json.version>
   </properties>
